@@ -1,0 +1,10 @@
+project_id = "gycqhuiablumdftxjnuh"
+
+[functions.fetch-twitter-posts]
+verify_jwt = false
+
+[functions.fetch-youtube-posts]
+verify_jwt = false
+
+[functions.fetch-reddit-posts]
+verify_jwt = false
